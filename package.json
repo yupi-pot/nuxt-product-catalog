@@ -1,0 +1,17 @@
+{
+  "name": "tz_Nuxt",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "nuxt": "^3.21.1",
+    "sass-embedded": "^1.97.3",
+    "vue": "latest"
+  }
+}

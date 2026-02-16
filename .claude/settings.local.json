@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "WebFetch(domain:test-task-api.tapir.ws)",
+      "WebFetch(domain:www.figma.com)",
+      "Bash(curl:*)",
+      "Bash(npx nuxi@latest init:*)",
+      "Bash(npm install:*)",
+      "Bash(node:*)"
+    ]
+  }
+}
